@@ -1,0 +1,8 @@
+{
+  "name": "Tbot",
+  "description": "A high-performance, modern AI assistant with text chat, image generation, vision capabilities, and persistent chat history.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
